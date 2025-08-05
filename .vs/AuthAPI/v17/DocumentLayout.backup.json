@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\userdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\userdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\migrations\\20250712001732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\migrations\\20250712001732_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|c:\\users\\crepa\\source\\repos\\authapi\\authapi\\migrations\\20250731075805_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD184B90-B354-4ABF-9BEA-7A712F77FAD5}|AuthAPI\\AuthAPI.csproj|solutionrelative:authapi\\migrations\\20250731075805_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\TokenDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\TokenDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\TokenDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\TokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:17:06.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AuthAPI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAwwOwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:30:19.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Program.cs",
+              "RelativeToolTip": "AuthAPI\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswDAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:56:44.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\appsettings.json",
+              "RelativeToolTip": "AuthAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-12T00:01:44.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:26:45.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250731075805_RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250731075805_RefreshToken.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Migrations\\20250731075805_RefreshToken.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250731075805_RefreshToken.cs",
+              "RelativeToolTip": "AuthAPI\\Migrations\\20250731075805_RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:58:06.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ChangePasswordDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:13:38.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Models\\AppUser.cs",
+              "RelativeToolTip": "AuthAPI\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:50:35.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AuthAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T23:53:32.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\ResetPasswordDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ResetPasswordDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T05:10:41.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T01:51:43.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "AuthAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:20:49.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AuthAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AuthAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-12T00:20:21.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoleResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RoleResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:23:14.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\CreateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:17:30.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoleAssignDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RoleAssignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:28:01.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\UserDetailDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\UserDetailDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\UserDetailDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\UserDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:03:32.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:49:44.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Dtos\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "AuthAPI\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:22:40.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250712001732_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250712001732_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AuthAPI\\Migrations\\20250712001732_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Crepa\\source\\repos\\AuthAPI\\AuthAPI\\Migrations\\20250712001732_InitialCreate.cs",
+              "RelativeToolTip": "AuthAPI\\Migrations\\20250712001732_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T00:17:32.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
